@@ -1,0 +1,6 @@
+{
+  "name": "CineFlow AI",
+  "description": "Enterprise-grade AI-powered YouTube documentary and video production pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
